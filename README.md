@@ -36,7 +36,6 @@ My approach is built around curiosity, creativity, consistency, and continuous g
 
 - **Software Development** — Building functional and maintainable applications.
 - **Frontend Engineering** — Creating intuitive, responsive, and engaging interfaces.
-- **Data Analytics** — Exploring data, identifying patterns, and discovering insights.
 - **Technology Exploration** — Learning new tools, frameworks, and emerging technologies.
 
 ## Tech Stack & Tools
